@@ -8,8 +8,7 @@
   ],
   "description": "<p>A simple syllable separator for text in Spanish (ideal for learning or teaching Spanish), supporting diphthongs, triphthongs, hiatus, custom exceptions, partially separated words, and a dictionary of irregular cases.</p>\n<p>Live demo: <a href='https://harmotus.github.io/syllable-separator/'>https://harmotus.github.io/syllable-separator/</a></p>",
   "access_right": "open",
-  "license": "MIT",
-  "language": "eng",
+  "license": "mit",
   "keywords": [
     "spanish",
     "syllable",
@@ -23,13 +22,5 @@
     "espanol",
     "javascript",
     "html5"
-  ],
-  "related_identifiers": [
-    {
-      "identifier": "https://github.com/harmotus/ortografia-simplificada",
-      "relation": "isrelatedto",
-      "scheme": "url",
-      "resource_type": "software"
-    }
   ]
 }
